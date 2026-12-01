@@ -83,19 +83,19 @@ if __name__ == "__main__":
 
    
     
-end_time = time.time()
-execution_time_minutes = (end_time - start_time) / 60
-print(f"Training completed in {execution_time_minutes:.2f} minutes.")
+    end_time = time.time()
+    execution_time_minutes = (end_time - start_time) / 60
+    print(f"Training completed in {execution_time_minutes:.2f} minutes.")
 
-# Salva os pesos do modelo + todo o histórico do treinamento
-caminho_arquivo = BASE_DIR / "spam_classifier_todo_modelo.pth"
-torch.save({
-        "model_state_dict": model.state_dict(),
-        "train_losses": train_losses,
-        "val_losses": val_losses,
-        "train_accs": train_accs,
-        "val_accs": val_accs,
-        "examples_seen": examples_seen,
-}, caminho_arquivo)
-print(f"Modelo e métricas salvos em: {caminho_arquivo}")
+    # Salva os pesos do modelo + todo o histórico do treinamento
+    caminho_arquivo = BASE_DIR / "spam_classifier_todo_modelo.pth"
+    torch.save({
+            "model_state_dict": model.state_dict(),
+            "train_losses": train_losses,
+            "val_losses": val_losses,
+            "train_accs": train_accs,
+            "val_accs": val_accs,
+            "examples_seen": examples_seen,
+    }, caminho_arquivo)
+    print(f"Modelo e métricas salvos em: {caminho_arquivo}")
 
