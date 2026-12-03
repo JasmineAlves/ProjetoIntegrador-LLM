@@ -1,3 +1,15 @@
 gpt2/
 __pycache__/
 *.pth
+
+# Checkpoints treinados e pesos base do GPT-2 (muito pesados para o GitHub)
+*.pth
+*.pt
+gpt2/
+
+# Arquivos temporários do Python e ambientes virtuais
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.exe
